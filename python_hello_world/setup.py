@@ -13,7 +13,7 @@ setup(
     version=version,
     packages=find_packages(where='src'),
     package_dir={'': 'src'},
-    description="A simple hello world package for build attestation POC",
+    description="A simple hello world package for the attestation POC",
     author="Cisco Security Services",
     python_requires=">=3.7",
     entry_points={
