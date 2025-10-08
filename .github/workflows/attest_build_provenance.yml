@@ -134,3 +134,14 @@ jobs:
     # - name: attestation bundle
     #   run: |
     #     cat ${{ steps.attest.outputs.bundle-path }}
+
+  context:
+    name: Print GH context
+    runs-on: ubuntu-latest
+    steps:
+      - name: github context
+        env:
+          GITHUB: ${{ toJSON(github) }}
+        run: |
+          echo "github"
+          echo $GITHUB
