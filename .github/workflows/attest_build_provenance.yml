@@ -33,7 +33,8 @@ jobs:
 
       - name: Get epoch time
         id: epoch
-        run: echo "time=$(date +%s)" >> $GITHUB_OUTPUT
+        # run: echo "time=$(date +%s)" >> $GITHUB_OUTPUT
+        run: echo "time=123456" >> $GITHUB_OUTPUT
 
       - name: Build Python source distribution
         id: build_sdist
